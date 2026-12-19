@@ -29,7 +29,7 @@
 ---
 
 # 💻 Tech Stack
-![run](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MmZuN25vYXVjMzlyOTF6eGZtMDY4cWQ1bGM1dTVudjh2Nm5iM3Y4byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xsCevAab5ufj37BeGR/giphy.gif)
+![run](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYW1obndvamNnaWQ5MHI2Zjk0NG05Mnd1bTc0Y2EybW1tNW9mazcwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FQrKPsolkooUTalcMx/giphy.gif)
 
 
 ### Languages
